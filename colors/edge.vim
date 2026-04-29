@@ -1173,6 +1173,7 @@ endfor
 " }}}
 " Saghen/blink.cmp {{{
 call edge#highlight('BlinkCmpLabelMatch', s:palette.blue, s:palette.none, 'bold')
+call edge#highlight('BlinkCmpGhostText', s:palette.grey, s:palette.none)
 for kind in g:edge_lsp_kind_color
   execute "highlight! link BlinkCmpKind" . kind[0] . " " . kind[1]
 endfor
