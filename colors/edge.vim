@@ -105,7 +105,7 @@ call edge#highlight('WarningMsg', s:palette.yellow, s:palette.none, 'bold')
 call edge#highlight('ModeMsg', s:palette.fg, s:palette.none, 'bold')
 call edge#highlight('MoreMsg', s:palette.blue, s:palette.none, 'bold')
 call edge#highlight('MatchParen', s:palette.none, s:palette.bg4)
-call edge#highlight('NonText', s:palette.bg4, s:palette.none)
+call edge#highlight('NonText', s:palette.grey, s:palette.none)
 if has('nvim')
   call edge#highlight('Whitespace', s:palette.bg4, s:palette.none)
   call edge#highlight('SpecialKey', s:palette.yellow, s:palette.none)
@@ -1173,7 +1173,6 @@ endfor
 " }}}
 " Saghen/blink.cmp {{{
 call edge#highlight('BlinkCmpLabelMatch', s:palette.blue, s:palette.none, 'bold')
-call edge#highlight('BlinkCmpGhostText', s:palette.grey, s:palette.none)
 for kind in g:edge_lsp_kind_color
   execute "highlight! link BlinkCmpKind" . kind[0] . " " . kind[1]
 endfor
